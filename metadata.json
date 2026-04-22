@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Chat & Admin",
+  "description": "A high-performance real-time chat application with group rooms, file sharing, and a comprehensive admin moderation dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
